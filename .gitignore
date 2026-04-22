@@ -1,0 +1,10 @@
+# Sensitive data
+.env
+*.log
+
+# Python specific
+__pycache__/
+*.py[cod]
+
+# Database
+*.sqlite3
